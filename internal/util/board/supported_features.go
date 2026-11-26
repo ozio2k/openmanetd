@@ -48,6 +48,9 @@ func GNSSsupoorted() bool {
 		return false
 	case BCM2711_RAVEN_USB:
 		return true
+	case GenericX86_64, GenericARMv8:
+		// gpsd with a USB GNSS receiver.
+		return true
 	default:
 		return false
 	}
@@ -94,6 +97,8 @@ func BLOSsupported() bool {
 		return true
 	case BCM2711_RAVEN_USB:
 		return true
+	case GenericX86_64, GenericARMv8:
+		return true
 	default:
 		return false
 	}
@@ -138,7 +143,8 @@ func CommsSupported() bool {
 		HalowLink2,
 		GW7100_2, GW7200_2, GW7300_2, GW7400,
 		GW7500_0, GW7500_2, GW7904, GW7905_0, GW7905_2,
-		BCM2711_RAVEN_USB:
+		BCM2711_RAVEN_USB,
+		GenericX86_64, GenericARMv8:
 		return true
 
 	case HeltecHD01V2:
