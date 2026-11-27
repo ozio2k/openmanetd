@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"github.com/openmanet/go-alfred"
+	alfred "github.com/openmanet/openmanetd/internal/alfredsock"
 	"github.com/openmanet/openmanetd/internal/database/models"
 	"github.com/openmanet/openmanetd/internal/gpsd"
 	"github.com/openmanet/openmanetd/internal/network"

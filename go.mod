@@ -20,7 +20,6 @@ require (
 	github.com/mdlayher/arp v0.0.0-20220512170110-6706a2966875
 	github.com/mdlayher/wifi v0.9.0
 	github.com/msteinert/pam/v2 v2.1.0
-	github.com/openmanet/go-alfred v0.0.0-20240429120015-8f3f3f4e2f4e
 	github.com/pion/interceptor v0.1.49
 	github.com/pion/rtcp v1.2.20
 	github.com/pion/rtp v1.10.5
@@ -96,5 +95,3 @@ require (
 	google.golang.org/genproto/googleapis/api v0.0.0-20260819154853-08b0e4226688 // indirect
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260819154853-08b0e4226688 // indirect
 )
-
-replace github.com/openmanet/go-alfred => ./internal/alfred

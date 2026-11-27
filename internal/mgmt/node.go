@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/openmanet/go-alfred"
+	alfred "github.com/openmanet/openmanetd/internal/alfredsock"
 	proto "github.com/openmanet/openmanetd/internal/api/openmanet/network/v1"
 	"github.com/openmanet/openmanetd/internal/database/models"
 	"github.com/openmanet/openmanetd/internal/network"

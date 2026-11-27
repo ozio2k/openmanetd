@@ -117,7 +117,7 @@ The config file lives at `/etc/openmanetd/config.yml`. Key sections:
 
 - A **DevContainer** is included with all required native libraries (CGO, PortAudio, SQLite, etc.).
 - The protobuf specs live in `proto/`, a git submodule from [OpenMANET/protobuf](https://github.com/OpenMANET/protobufs). If empty: `git submodule update --init --recursive`, then `make buf`.
-- **CGO is required** for the full build (`go-sqlite3`, `portaudio`, `go-alfred`). Use `make build-lite` to skip comms/whisper.
+- **CGO is required** for the full build (`go-sqlite3`, `portaudio`). Use `make build-lite` to skip comms/whisper.
 - Never edit `internal/api/`, `frontend/src/gen/`, or `internal/database/models/` — these are generated and will be overwritten.
 
 | Task | Command |

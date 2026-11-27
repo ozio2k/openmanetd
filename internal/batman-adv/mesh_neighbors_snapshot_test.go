@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/openmanet/go-alfred"
+	alfred "github.com/openmanet/openmanetd/internal/alfredsock"
 	netv1 "github.com/openmanet/openmanetd/internal/api/openmanet/network/v1"
 	batmanadv "github.com/openmanet/openmanetd/internal/batman-adv"
 	"github.com/rs/zerolog"

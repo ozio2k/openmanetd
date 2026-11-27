@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/openmanet/go-alfred"
+	alfred "github.com/openmanet/openmanetd/internal/alfredsock"
 	batmanadv "github.com/openmanet/openmanetd/internal/batman-adv"
 	"github.com/openmanet/openmanetd/internal/database/models"
 	"github.com/openmanet/openmanetd/internal/network"
