@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Copyright (C) 2026 OpenMANET Universal contributors
+// Copyright (C) 2026 OpenMANET x86-ARM contributors
 
 // Package alfred is a small, pure-Go client for the alfred daemon's UNIX-socket
 // protocol (https://www.open-mesh.org/projects/alfred). It replaces the cgo

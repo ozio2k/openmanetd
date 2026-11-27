@@ -28,7 +28,7 @@ const (
 	// Raven
 	BCM2711_RAVEN_USB string = "bcm2711,raven"
 
-	// OpenMANET Universal generic boards. The model ID is set in
+	// OpenMANET x86-ARM generic boards. The model ID is set in
 	// /etc/board.json by bsp-generic-pc (board.d/99_omu_board_id), because
 	// x86 and armsr have no device-tree compatible to key off.
 	GenericX86_64 string = "omu,generic-x86-64"
