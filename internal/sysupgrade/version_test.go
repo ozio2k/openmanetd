@@ -49,6 +49,9 @@ func TestParseFromDescription(t *testing.T) {
 		{name: "OpenWrt + OpenMANET", input: "OpenWrt 23.05.3 / OpenMANET 1.7.0", wantTag: "1.7.0", wantPatch: 0},
 		{name: "OpenMANET branch + version", input: "OpenMANET 24.10 1.7.0", wantTag: "1.7.0"},
 		{name: "OpenMANET only", input: "OpenMANET 2.0.0", wantTag: "2.0.0"},
+		{name: "distribution name with digits", input: "OpenMANET x86-ARM 24.10 1.8.1 r0-11e1fdda", wantTag: "1.8.1"},
+		{name: "distribution name with digits, no branch", input: "OpenMANET x86-ARM 1.8.1", wantTag: "1.8.1"},
+		{name: "digits but no semver", input: "OpenMANET x86-ARM 24.10", wantErr: true},
 		{name: "no OpenMANET", input: "OpenWrt 23.05.3", wantErr: true},
 		{name: "empty", input: "", wantErr: true},
 	}

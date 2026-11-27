@@ -12,9 +12,11 @@ import (
 var versionRE = regexp.MustCompile(`^v?(\d+)\.(\d+)\.(\d+)(?:[-.]([0-9A-Za-z.-]+))?$`)
 
 // descriptionRE pulls the OpenMANET semver out of a free-form
-// DISTRIB_DESCRIPTION. Matches "OpenMANET 24.10 1.7.0" and
-// "OpenWrt 23.05.3 / OpenMANET 1.7.0".
-var descriptionRE = regexp.MustCompile(`OpenMANET[^0-9]*(?:\d+\.\d+\s+)?(\d+\.\d+\.\d+(?:[-.][0-9A-Za-z.-]+)?)`)
+// DISTRIB_DESCRIPTION. Matches "OpenMANET 24.10 1.7.0",
+// "OpenWrt 23.05.3 / OpenMANET 1.7.0", and distribution names that
+// contain digits, such as "OpenMANET x86-ARM 24.10 1.8.1": the lazy
+// .*? skips everything up to the first MAJOR.MINOR.PATCH.
+var descriptionRE = regexp.MustCompile(`OpenMANET.*?(?:\d+\.\d+\s+)?(\d+\.\d+\.\d+(?:[-.][0-9A-Za-z.-]+)?)`)
 
 // Version is a parsed semver-shaped version with optional pre-release.
 type Version struct {
