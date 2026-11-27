@@ -10,9 +10,11 @@ import (
 )
 
 // openmanetVersionRE pulls the OpenMANET semver out of a DISTRIB_DESCRIPTION
-// such as "OpenWrt 23.05.3 / OpenMANET 1.7.0" or "OpenMANET 24.10 1.7.0".
-// The match group is X.Y.Z (with optional pre-release suffix).
-var openmanetVersionRE = regexp.MustCompile(`OpenMANET[^0-9]*(?:\d+\.\d+\s+)?(\d+\.\d+\.\d+(?:[-.][0-9A-Za-z.-]+)?)`)
+// such as "OpenWrt 23.05.3 / OpenMANET 1.7.0", "OpenMANET 24.10 1.7.0" or
+// "OpenMANET x86-ARM 24.10 1.8.1" (a distribution name with digits: the lazy
+// .*? skips to the first X.Y.Z). The match group is X.Y.Z (with optional
+// pre-release suffix).
+var openmanetVersionRE = regexp.MustCompile(`OpenMANET.*?(?:\d+\.\d+\s+)?(\d+\.\d+\.\d+(?:[-.][0-9A-Za-z.-]+)?)`)
 
 // FirmwareInfo holds parsed OpenWrt release metadata. All fields come from
 // /etc/openwrt_release except OpenMANETVer, which is derived by regex from

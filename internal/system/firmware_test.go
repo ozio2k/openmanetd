@@ -52,6 +52,19 @@ DISTRIB_DESCRIPTION='OpenMANET 24.10 1.7.0'
 			},
 		},
 		{
+			name: "distribution name with digits",
+			input: `DISTRIB_ID='OpenWrt'
+DISTRIB_RELEASE='24.10'
+DISTRIB_DESCRIPTION='OpenMANET x86-ARM 24.10 1.8.1 r0-8a3c3263'
+`,
+			want: FirmwareInfo{
+				Description:  "OpenMANET x86-ARM 24.10 1.8.1 r0-8a3c3263",
+				Distribution: "OpenWrt",
+				Release:      "24.10",
+				OpenMANETVer: "1.8.1",
+			},
+		},
+		{
 			name: "double-quoted value",
 			input: `DISTRIB_DESCRIPTION="OpenWrt 24.01.0"
 `,
